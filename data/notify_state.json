@@ -1,11 +1,11 @@
 {
     "clan": {
         "donations": {
-            "received": 0,
-            "total": 0,
-            "week": "20261130"
+            "received": 77,
+            "total": 143,
+            "week": "20261202"
         },
-        "lastSnapshot": "members_20261130.json",
+        "lastSnapshot": "members_20261202.json",
         "memberTags": [
             "#2UU9VRLCG",
             "#2V29JQYYQ",
@@ -13,7 +13,6 @@
             "#8VRUGQPC",
             "#CLPVU2CU",
             "#GJQ0UV8UC",
-            "#GJYVUL0L2",
             "#GUVVY9VPQ",
             "#GVLR8V9G9",
             "#GVRUYU8G2",
