@@ -40,7 +40,7 @@
                     "name": "Barbarian Camp",
                     "districtHallLevel": 2,
                     "destructionPercent": 100,
-                    "stars": 3,
+                    "stars": 0,
                     "attackCount": 3,
                     "totalLooted": 4427,
                     "attacks": [
@@ -75,7 +75,7 @@
                     "name": "Wizard Valley",
                     "districtHallLevel": 2,
                     "destructionPercent": 100,
-                    "stars": 3,
+                    "stars": 0,
                     "attackCount": 2,
                     "totalLooted": 4759,
                     "attacks": [
@@ -102,7 +102,7 @@
                     "name": "Balloon Lagoon",
                     "districtHallLevel": 1,
                     "destructionPercent": 100,
-                    "stars": 3,
+                    "stars": 0,
                     "attackCount": 2,
                     "totalLooted": 4395,
                     "attacks": [
@@ -129,7 +129,7 @@
                     "name": "Builder's Workshop",
                     "districtHallLevel": 1,
                     "destructionPercent": 100,
-                    "stars": 3,
+                    "stars": 0,
                     "attackCount": 1,
                     "totalLooted": 2683,
                     "attacks": [
