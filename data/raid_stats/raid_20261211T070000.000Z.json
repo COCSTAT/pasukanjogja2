@@ -1,0 +1,339 @@
+{
+    "state": "ongoing",
+    "startTime": "20261211T070000.000Z",
+    "endTime": "20261214T070000.000Z",
+    "capitalTotalLoot": 7380,
+    "raidsCompleted": 1,
+    "totalAttacks": 6,
+    "enemyDistrictsDestroyed": 2,
+    "offensiveReward": 0,
+    "defensiveReward": 0,
+    "members": [
+        {
+            "tag": "#R9JCU8Q88",
+            "name": "azka",
+            "attacks": 6,
+            "attackLimit": 5,
+            "bonusAttackLimit": 1,
+            "capitalResourcesLooted": 7380
+        }
+    ],
+    "attackLog": [
+        {
+            "defender": {
+                "tag": "#80V2J9QJ",
+                "name": "ARMOCE",
+                "level": 9,
+                "badgeUrls": {
+                    "small": "https://api-assets.clashofclans.com/badges/70/kAAXtMlkA517U_wTdpAPAJYRnx6bDOERXjA9PVcCtGM.png",
+                    "large": "https://api-assets.clashofclans.com/badges/512/kAAXtMlkA517U_wTdpAPAJYRnx6bDOERXjA9PVcCtGM.png",
+                    "medium": "https://api-assets.clashofclans.com/badges/200/kAAXtMlkA517U_wTdpAPAJYRnx6bDOERXjA9PVcCtGM.png"
+                }
+            },
+            "attackCount": 6,
+            "districtCount": 5,
+            "districtsDestroyed": 2,
+            "districts": [
+                {
+                    "id": 70000000,
+                    "name": "Capital Peak",
+                    "districtHallLevel": 5,
+                    "destructionPercent": 0,
+                    "stars": 0,
+                    "attackCount": 0,
+                    "totalLooted": 0
+                },
+                {
+                    "id": 70000001,
+                    "name": "Barbarian Camp",
+                    "districtHallLevel": 2,
+                    "destructionPercent": 0,
+                    "stars": 0,
+                    "attackCount": 0,
+                    "totalLooted": 0
+                },
+                {
+                    "id": 70000002,
+                    "name": "Wizard Valley",
+                    "districtHallLevel": 2,
+                    "destructionPercent": 0,
+                    "stars": 0,
+                    "attackCount": 0,
+                    "totalLooted": 0
+                },
+                {
+                    "id": 70000003,
+                    "name": "Balloon Lagoon",
+                    "districtHallLevel": 2,
+                    "destructionPercent": 100,
+                    "stars": 3,
+                    "attackCount": 4,
+                    "totalLooted": 4604,
+                    "attacks": [
+                        {
+                            "attacker": {
+                                "tag": "#R9JCU8Q88",
+                                "name": "azka"
+                            },
+                            "destructionPercent": 100,
+                            "stars": 3
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#R9JCU8Q88",
+                                "name": "azka"
+                            },
+                            "destructionPercent": 89,
+                            "stars": 2
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#R9JCU8Q88",
+                                "name": "azka"
+                            },
+                            "destructionPercent": 49,
+                            "stars": 0
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#R9JCU8Q88",
+                                "name": "azka"
+                            },
+                            "destructionPercent": 26,
+                            "stars": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 70000004,
+                    "name": "Builder's Workshop",
+                    "districtHallLevel": 1,
+                    "destructionPercent": 100,
+                    "stars": 3,
+                    "attackCount": 2,
+                    "totalLooted": 2776,
+                    "attacks": [
+                        {
+                            "attacker": {
+                                "tag": "#R9JCU8Q88",
+                                "name": "azka"
+                            },
+                            "destructionPercent": 100,
+                            "stars": 3
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#R9JCU8Q88",
+                                "name": "azka"
+                            },
+                            "destructionPercent": 31,
+                            "stars": 0
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "defenseLog": [
+        {
+            "attacker": {
+                "tag": "#2CL90PL8L",
+                "name": "Big Boom",
+                "level": 6,
+                "badgeUrls": {
+                    "small": "https://api-assets.clashofclans.com/badges/70/6nMTcfkFAnMU4m5iqEyWT5_YP9nWWReUX7FL6zZPWJg.png",
+                    "large": "https://api-assets.clashofclans.com/badges/512/6nMTcfkFAnMU4m5iqEyWT5_YP9nWWReUX7FL6zZPWJg.png",
+                    "medium": "https://api-assets.clashofclans.com/badges/200/6nMTcfkFAnMU4m5iqEyWT5_YP9nWWReUX7FL6zZPWJg.png"
+                }
+            },
+            "attackCount": 16,
+            "districtCount": 5,
+            "districtsDestroyed": 5,
+            "districts": [
+                {
+                    "id": 70000000,
+                    "name": "Capital Peak",
+                    "districtHallLevel": 5,
+                    "destructionPercent": 100,
+                    "stars": 3,
+                    "attackCount": 5,
+                    "totalLooted": 5915,
+                    "attacks": [
+                        {
+                            "attacker": {
+                                "tag": "#VJLPVRQ8",
+                                "name": "thea nea"
+                            },
+                            "destructionPercent": 100,
+                            "stars": 3
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#VJLPVRQ8",
+                                "name": "thea nea"
+                            },
+                            "destructionPercent": 93,
+                            "stars": 2
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#VJLPVRQ8",
+                                "name": "thea nea"
+                            },
+                            "destructionPercent": 71,
+                            "stars": 2
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#GJRY2Q9YR",
+                                "name": "jabjfc"
+                            },
+                            "destructionPercent": 58,
+                            "stars": 1
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#GUYV2RCCR",
+                                "name": "reza"
+                            },
+                            "destructionPercent": 6,
+                            "stars": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 70000001,
+                    "name": "Barbarian Camp",
+                    "districtHallLevel": 2,
+                    "destructionPercent": 100,
+                    "stars": 3,
+                    "attackCount": 3,
+                    "totalLooted": 4286,
+                    "attacks": [
+                        {
+                            "attacker": {
+                                "tag": "#GUYV2RCCR",
+                                "name": "reza"
+                            },
+                            "destructionPercent": 100,
+                            "stars": 3
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#GUYV2RCCR",
+                                "name": "reza"
+                            },
+                            "destructionPercent": 61,
+                            "stars": 2
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#GUYV2RCCR",
+                                "name": "reza"
+                            },
+                            "destructionPercent": 21,
+                            "stars": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 70000002,
+                    "name": "Wizard Valley",
+                    "districtHallLevel": 2,
+                    "destructionPercent": 100,
+                    "stars": 3,
+                    "attackCount": 3,
+                    "totalLooted": 5032,
+                    "attacks": [
+                        {
+                            "attacker": {
+                                "tag": "#GUYV2RCCR",
+                                "name": "reza"
+                            },
+                            "destructionPercent": 100,
+                            "stars": 3
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#GUYV2RCCR",
+                                "name": "reza"
+                            },
+                            "destructionPercent": 73,
+                            "stars": 2
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#LP2YR9QRJ",
+                                "name": "kji"
+                            },
+                            "destructionPercent": 38,
+                            "stars": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 70000003,
+                    "name": "Balloon Lagoon",
+                    "districtHallLevel": 1,
+                    "destructionPercent": 100,
+                    "stars": 3,
+                    "attackCount": 3,
+                    "totalLooted": 4524,
+                    "attacks": [
+                        {
+                            "attacker": {
+                                "tag": "#LP2YR9QRJ",
+                                "name": "kji"
+                            },
+                            "destructionPercent": 100,
+                            "stars": 3
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#LP2YR9QRJ",
+                                "name": "kji"
+                            },
+                            "destructionPercent": 70,
+                            "stars": 2
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#LP2YR9QRJ",
+                                "name": "kji"
+                            },
+                            "destructionPercent": 45,
+                            "stars": 1
+                        }
+                    ]
+                },
+                {
+                    "id": 70000004,
+                    "name": "Builder's Workshop",
+                    "districtHallLevel": 1,
+                    "destructionPercent": 100,
+                    "stars": 3,
+                    "attackCount": 2,
+                    "totalLooted": 2869,
+                    "attacks": [
+                        {
+                            "attacker": {
+                                "tag": "#LP2YR9QRJ",
+                                "name": "kji"
+                            },
+                            "destructionPercent": 100,
+                            "stars": 3
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#LP2YR9QRJ",
+                                "name": "kji"
+                            },
+                            "destructionPercent": 74,
+                            "stars": 2
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
