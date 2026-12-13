@@ -2,13 +2,21 @@
     "state": "ongoing",
     "startTime": "20261211T070000.000Z",
     "endTime": "20261214T070000.000Z",
-    "capitalTotalLoot": 18811,
-    "raidsCompleted": 1,
-    "totalAttacks": 16,
-    "enemyDistrictsDestroyed": 4,
+    "capitalTotalLoot": 28036,
+    "raidsCompleted": 2,
+    "totalAttacks": 25,
+    "enemyDistrictsDestroyed": 6,
     "offensiveReward": 0,
     "defensiveReward": 0,
     "members": [
+        {
+            "tag": "#R08UVU0VJ",
+            "name": "\u043c\u0430\u0433\u0436\u0430\u043d",
+            "attacks": 1,
+            "attackLimit": 5,
+            "bonusAttackLimit": 0,
+            "capitalResourcesLooted": 1030
+        },
         {
             "tag": "#R9UUVY9RR",
             "name": "ye",
@@ -20,10 +28,18 @@
         {
             "tag": "#8VRUGQPC",
             "name": "zai nab",
-            "attacks": 4,
+            "attacks": 6,
             "attackLimit": 5,
             "bonusAttackLimit": 1,
-            "capitalResourcesLooted": 4084
+            "capitalResourcesLooted": 4754
+        },
+        {
+            "tag": "#R9R08L2L8",
+            "name": "PG",
+            "attacks": 6,
+            "attackLimit": 5,
+            "bonusAttackLimit": 1,
+            "capitalResourcesLooted": 7525
         },
         {
             "tag": "#R9JCU8Q88",
@@ -46,19 +62,67 @@
                     "medium": "https://api-assets.clashofclans.com/badges/200/kAAXtMlkA517U_wTdpAPAJYRnx6bDOERXjA9PVcCtGM.png"
                 }
             },
-            "attackCount": 16,
+            "attackCount": 22,
             "districtCount": 5,
-            "districtsDestroyed": 4,
+            "districtsDestroyed": 5,
             "districts": [
                 {
                     "id": 70000000,
                     "name": "Capital Peak",
                     "districtHallLevel": 5,
-                    "destructionPercent": 47,
-                    "stars": 0,
-                    "attackCount": 3,
-                    "totalLooted": 2300,
+                    "destructionPercent": 100,
+                    "stars": 3,
+                    "attackCount": 9,
+                    "totalLooted": 7015,
                     "attacks": [
+                        {
+                            "attacker": {
+                                "tag": "#R9R08L2L8",
+                                "name": "PG"
+                            },
+                            "destructionPercent": 100,
+                            "stars": 3
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#R9R08L2L8",
+                                "name": "PG"
+                            },
+                            "destructionPercent": 91,
+                            "stars": 1
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#R9R08L2L8",
+                                "name": "PG"
+                            },
+                            "destructionPercent": 88,
+                            "stars": 1
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#R9R08L2L8",
+                                "name": "PG"
+                            },
+                            "destructionPercent": 84,
+                            "stars": 1
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#8VRUGQPC",
+                                "name": "zai nab"
+                            },
+                            "destructionPercent": 56,
+                            "stars": 1
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#8VRUGQPC",
+                                "name": "zai nab"
+                            },
+                            "destructionPercent": 54,
+                            "stars": 1
+                        },
                         {
                             "attacker": {
                                 "tag": "#8VRUGQPC",
@@ -230,6 +294,96 @@
                             },
                             "destructionPercent": 31,
                             "stars": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "defender": {
+                "tag": "#2YUJYG9G8",
+                "name": "Hunter House",
+                "level": 7,
+                "badgeUrls": {
+                    "small": "https://api-assets.clashofclans.com/badges/70/umKKcqefu4znXRNYf-WsRcn01MbXVfU27UPBYdoSpNc.png",
+                    "large": "https://api-assets.clashofclans.com/badges/512/umKKcqefu4znXRNYf-WsRcn01MbXVfU27UPBYdoSpNc.png",
+                    "medium": "https://api-assets.clashofclans.com/badges/200/umKKcqefu4znXRNYf-WsRcn01MbXVfU27UPBYdoSpNc.png"
+                }
+            },
+            "attackCount": 3,
+            "districtCount": 5,
+            "districtsDestroyed": 1,
+            "districts": [
+                {
+                    "id": 70000000,
+                    "name": "Capital Peak",
+                    "districtHallLevel": 5,
+                    "destructionPercent": 0,
+                    "stars": 0,
+                    "attackCount": 0,
+                    "totalLooted": 0
+                },
+                {
+                    "id": 70000001,
+                    "name": "Barbarian Camp",
+                    "districtHallLevel": 2,
+                    "destructionPercent": 0,
+                    "stars": 0,
+                    "attackCount": 0,
+                    "totalLooted": 0
+                },
+                {
+                    "id": 70000002,
+                    "name": "Wizard Valley",
+                    "districtHallLevel": 2,
+                    "destructionPercent": 0,
+                    "stars": 0,
+                    "attackCount": 0,
+                    "totalLooted": 0
+                },
+                {
+                    "id": 70000003,
+                    "name": "Balloon Lagoon",
+                    "districtHallLevel": 1,
+                    "destructionPercent": 35,
+                    "stars": 0,
+                    "attackCount": 1,
+                    "totalLooted": 1030,
+                    "attacks": [
+                        {
+                            "attacker": {
+                                "tag": "#R08UVU0VJ",
+                                "name": "\u043c\u0430\u0433\u0436\u0430\u043d"
+                            },
+                            "destructionPercent": 35,
+                            "stars": 0
+                        }
+                    ]
+                },
+                {
+                    "id": 70000004,
+                    "name": "Builder's Workshop",
+                    "districtHallLevel": 1,
+                    "destructionPercent": 100,
+                    "stars": 3,
+                    "attackCount": 2,
+                    "totalLooted": 3480,
+                    "attacks": [
+                        {
+                            "attacker": {
+                                "tag": "#R9R08L2L8",
+                                "name": "PG"
+                            },
+                            "destructionPercent": 100,
+                            "stars": 3
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#R9R08L2L8",
+                                "name": "PG"
+                            },
+                            "destructionPercent": 66,
+                            "stars": 2
                         }
                     ]
                 }
