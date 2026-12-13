@@ -2,10 +2,10 @@
     "state": "ongoing",
     "startTime": "20261211T070000.000Z",
     "endTime": "20261214T070000.000Z",
-    "capitalTotalLoot": 14727,
+    "capitalTotalLoot": 18811,
     "raidsCompleted": 1,
-    "totalAttacks": 12,
-    "enemyDistrictsDestroyed": 3,
+    "totalAttacks": 16,
+    "enemyDistrictsDestroyed": 4,
     "offensiveReward": 0,
     "defensiveReward": 0,
     "members": [
@@ -16,6 +16,14 @@
             "attackLimit": 5,
             "bonusAttackLimit": 1,
             "capitalResourcesLooted": 7347
+        },
+        {
+            "tag": "#8VRUGQPC",
+            "name": "zai nab",
+            "attacks": 4,
+            "attackLimit": 5,
+            "bonusAttackLimit": 1,
+            "capitalResourcesLooted": 4084
         },
         {
             "tag": "#R9JCU8Q88",
@@ -38,28 +46,62 @@
                     "medium": "https://api-assets.clashofclans.com/badges/200/kAAXtMlkA517U_wTdpAPAJYRnx6bDOERXjA9PVcCtGM.png"
                 }
             },
-            "attackCount": 12,
+            "attackCount": 16,
             "districtCount": 5,
-            "districtsDestroyed": 3,
+            "districtsDestroyed": 4,
             "districts": [
                 {
                     "id": 70000000,
                     "name": "Capital Peak",
                     "districtHallLevel": 5,
-                    "destructionPercent": 0,
+                    "destructionPercent": 47,
                     "stars": 0,
-                    "attackCount": 0,
-                    "totalLooted": 0
+                    "attackCount": 3,
+                    "totalLooted": 2300,
+                    "attacks": [
+                        {
+                            "attacker": {
+                                "tag": "#8VRUGQPC",
+                                "name": "zai nab"
+                            },
+                            "destructionPercent": 47,
+                            "stars": 0
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#8VRUGQPC",
+                                "name": "zai nab"
+                            },
+                            "destructionPercent": 39,
+                            "stars": 0
+                        },
+                        {
+                            "attacker": {
+                                "tag": "#8VRUGQPC",
+                                "name": "zai nab"
+                            },
+                            "destructionPercent": 35,
+                            "stars": 0
+                        }
+                    ]
                 },
                 {
                     "id": 70000001,
                     "name": "Barbarian Camp",
                     "districtHallLevel": 2,
-                    "destructionPercent": 65,
-                    "stars": 2,
-                    "attackCount": 2,
-                    "totalLooted": 2685,
+                    "destructionPercent": 100,
+                    "stars": 3,
+                    "attackCount": 3,
+                    "totalLooted": 4469,
                     "attacks": [
+                        {
+                            "attacker": {
+                                "tag": "#8VRUGQPC",
+                                "name": "zai nab"
+                            },
+                            "destructionPercent": 100,
+                            "stars": 3
+                        },
                         {
                             "attacker": {
                                 "tag": "#R9UUVY9RR",
