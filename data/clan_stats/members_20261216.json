@@ -17,7 +17,7 @@
     },
     "clanLevel": 9,
     "clanPoints": 15800,
-    "clanBuilderBasePoints": 17819,
+    "clanBuilderBasePoints": 17863,
     "clanCapitalPoints": 408,
     "capitalLeague": {
         "id": 85000002,
@@ -41,7 +41,7 @@
             "name": "zai nab",
             "role": "coLeader",
             "townHallLevel": 15,
-            "expLevel": 158,
+            "expLevel": 159,
             "league": {
                 "id": 29000000,
                 "name": "Unranked",
@@ -58,8 +58,8 @@
                     "large": "https://api-assets.clashofclans.com/leaguetiers/326/yS8XBv_a_SNtCpcofsWMFaojRNwO504Py7HyDCBCjYU.png"
                 }
             },
-            "trophies": 479,
-            "builderBaseTrophies": 1955,
+            "trophies": 533,
+            "builderBaseTrophies": 2072,
             "clanRank": 1,
             "previousClanRank": 1,
             "donations": 660,
@@ -85,8 +85,8 @@
                 ]
             },
             "builderBaseLeague": {
-                "id": 44000019,
-                "name": "Copper League I"
+                "id": 44000020,
+                "name": "Brass League III"
             }
         },
         {
@@ -360,7 +360,7 @@
             "name": "\u043c\u0430\u0433\u0436\u0430\u043d",
             "role": "admin",
             "townHallLevel": 13,
-            "expLevel": 127,
+            "expLevel": 128,
             "league": {
                 "id": 29000000,
                 "name": "Unranked",
@@ -378,7 +378,7 @@
                 }
             },
             "trophies": 0,
-            "builderBaseTrophies": 2603,
+            "builderBaseTrophies": 2630,
             "clanRank": 7,
             "previousClanRank": 7,
             "donations": 190,
